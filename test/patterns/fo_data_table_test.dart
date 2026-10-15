@@ -119,6 +119,37 @@ void main() {
       },
     );
 
+    testWidgets('a row holding a 40 px control is 48 tall', (
+      WidgetTester tester,
+    ) async {
+      tester.view.physicalSize = const Size(1280, 900);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      await _pump(
+        tester,
+        _table(
+          rows: _rows(2),
+          columns: <FoTableColumn<_Row>>[
+            FoTableColumn<_Row>(
+              label: const Text('Entry'),
+              cellBuilder: (BuildContext c, _Row r) =>
+                  SizedBox(key: ValueKey<int>(r.id), height: 40, width: 40),
+              cardValueBuilder: (_Row r) => r.name,
+            ),
+          ],
+          onRowTap: (_Row r) {},
+        ),
+      );
+
+      final Rect row = tester.getRect(
+        find.ancestor(
+          of: find.byKey(const ValueKey<int>(0)),
+          matching: find.byType(InkWell),
+        ),
+      );
+      expect(row.height, 48);
+    });
+
     testWidgets('a row is one line of at least 48, the heading band 36', (
       WidgetTester tester,
     ) async {

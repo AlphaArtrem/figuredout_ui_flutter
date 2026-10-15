@@ -526,7 +526,8 @@ class _ContentTable<T> extends StatelessWidget {
       child: Padding(
         padding: EdgeInsets.symmetric(
           horizontal: context.foSpacing.lg,
-          vertical: context.foSpacing.sm,
+          // xs, so a row holding a 40 px control stays at the 48 minimum.
+          vertical: context.foSpacing.xs,
         ),
         child: _line(context, <Widget>[
           for (final FoTableColumn<T> column in columns)
