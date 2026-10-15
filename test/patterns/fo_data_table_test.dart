@@ -150,6 +150,61 @@ void main() {
       expect(row.height, 48);
     });
 
+    testWidgets('a figure column is followed by an extra spacing.sm gap', (
+      WidgetTester tester,
+    ) async {
+      tester.view.physicalSize = const Size(1280, 900);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      await _pump(
+        tester,
+        _table(
+          rows: _rows(1),
+          columns: <FoTableColumn<_Row>>[
+            FoTableColumn<_Row>(
+              label: const Text('Quantity'),
+              numeric: true,
+              width: 100,
+              cellBuilder: (BuildContext c, _Row r) => Text('${r.qty}'),
+              cardValueBuilder: (_Row r) => '${r.qty}',
+            ),
+            FoTableColumn<_Row>(
+              label: const Text('Entry'),
+              cellBuilder: (BuildContext c, _Row r) => Text(r.name),
+              cardValueBuilder: (_Row r) => r.name,
+            ),
+            FoTableColumn<_Row>(
+              label: const Text('Other'),
+              numeric: true,
+              width: 100,
+              cellBuilder: (BuildContext c, _Row r) => Text('${r.qty}'),
+              cardValueBuilder: (_Row r) => '${r.qty}',
+            ),
+          ],
+        ),
+      );
+
+      final BuildContext context =
+          tester.element(find.byType(FoDataTable<_Row>));
+      final double md = context.foSpacing.md;
+      final double sm = context.foSpacing.sm;
+      // Right edge of the figure cell to the left edge of the text after it,
+      // in the row and in the heading band.
+      for (final (String figure, String text) in <(String, String)>[
+        ('0', 'Entry 0'),
+        ('QUANTITY', 'ENTRY'),
+      ]) {
+        final double gap = tester.getTopLeft(find.text(text)).dx -
+            tester.getTopRight(find.text(figure).first).dx;
+        expect(gap, md + sm, reason: '$figure then $text');
+      }
+      // Text then a figure: the plain gap.
+      expect(
+        tester.getTopRight(find.text('Entry 0')).dx,
+        lessThan(tester.getTopLeft(find.text('0').last).dx),
+      );
+    });
+
     testWidgets('a row is one line of at least 48, the heading band 36', (
       WidgetTester tester,
     ) async {

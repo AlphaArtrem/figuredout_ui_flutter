@@ -446,7 +446,13 @@ class _ContentTable<T> extends StatelessWidget {
     return Row(
       children: <Widget>[
         for (int i = 0; i < columns.length; i++) ...<Widget>[
-          if (i > 0) SizedBox(width: gap),
+          // A figure never touches the text that follows it.
+          if (i > 0)
+            SizedBox(
+              width: columns[i - 1].numeric && !columns[i].numeric
+                  ? gap + context.foSpacing.sm
+                  : gap,
+            ),
           if (columns[i].width != null)
             SizedBox(width: columns[i].width, child: cells[i])
           else
