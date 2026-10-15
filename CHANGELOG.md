@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.8.2
+
+Two layout fixes to `FoDataTable(sizing: content)` that Luxe found moving onto it. Only `content`
+changes; `fill` is untouched. **Nothing changes for an app that does not use `content`.**
+
+### Fixed
+
+- **A `content` row pads vertically by `spacing.xs` (4), not `sm`.** A row holding a 40 px
+  control was 56 tall; it is now 48. The 48 minimum row height is unchanged.
+- **A figure never touches the text after it.** In `content`, a numeric column followed by a
+  text column gets an extra `spacing.sm` after the usual column gap, in the rows and the heading
+  band alike.
+
 ## 0.8.1
 
 Three fixes Luxe's browser check found in 0.8.0 and one small addition. **Nothing changes for an
