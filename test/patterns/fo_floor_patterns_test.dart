@@ -1071,7 +1071,7 @@ void main() {
     testWidgets('a marker ring leaves the marked control visible', (
       WidgetTester tester,
     ) async {
-      // Luxe F-4: the ring was a BoxShadow, which Flutter paints across its
+      // Found in a consuming app: the ring was a BoxShadow, which Flutter paints across its
       // whole shape, so the inside of the box was opaque. Read real pixels
       // over a solid red picture: red inside the box, ring and halo outside.
       final GlobalKey boundary = GlobalKey();
@@ -1316,7 +1316,7 @@ void main() {
     });
   });
 
-  group('layout rules from the owner review', () {
+  group('layout rules', () {
     testWidgets('1. a stepper value is typed between − and +', (
       WidgetTester tester,
     ) async {

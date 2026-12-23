@@ -4,7 +4,7 @@ import 'package:figuredout_ui/figuredout_ui.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-/// G1: `ThemeExtension.lerp` is where new tokens go to die.
+/// `ThemeExtension.lerp` is where new tokens go to die.
 ///
 /// Add a colour to [FoColors] and forget it in `FoColors.lerp` and it silently
 /// freezes at its `from` value for the whole of every theme animation. The

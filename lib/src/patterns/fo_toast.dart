@@ -15,8 +15,7 @@ import '../tokens/fo_tokens.dart';
 /// in a disc of its own wash, rather than a full-bleed coloured bar. A bar has
 /// to solve legible-text-on-a-saturated-ground in both themes; a mark on its
 /// wash is the pairing the contrast test already measures. (Until 0.7.0 it was
-/// a coloured rule down the leading edge — the left-border accent card the
-/// redesign retired everywhere.)
+/// a coloured rule down the leading edge, which rule 6 now bans.)
 ///
 /// **Say what happened, and to which record.** Pass `title` for the event
 /// ("Pressing recorded") and the message for the record ("110 pieces of Deep

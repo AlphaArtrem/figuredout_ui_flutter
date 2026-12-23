@@ -9,7 +9,7 @@ import 'package:flutter_test/flutter_test.dart';
 /// badge or an info banner actually produces, and it is where the web package
 /// found `--color-success` failing AA at 2.77:1.
 ///
-/// On a green run this rewrites `docs/contrast-report.md`, so the report can
+/// On a green run this rewrites `doc/contrast-report.md`, so the report can
 /// never go stale: it is a build artefact of the check, not a document someone
 /// remembers to update.
 void main() {
@@ -66,7 +66,7 @@ void main() {
       ratio,
       lessThan(threshold),
       reason: '$theme: $ink on $on now clears $threshold:1 — delete its entry '
-          'from _waivers in this test and from docs/contrast-report.md.',
+          'from _waivers in this test and from doc/contrast-report.md.',
     );
   }
 
@@ -174,13 +174,15 @@ void main() {
 
   tearDownAll(() {
     if (rows.isEmpty) return;
-    File('docs/contrast-report.md').writeAsStringSync(_report(rows));
+    File('doc/contrast-report.md')
+      ..createSync(recursive: true)
+      ..writeAsStringSync(_report(rows));
   });
 }
 
 /// Pairs that are below their threshold, measured, accepted for now, and
 /// **owned by the web package** — the colours are ported verbatim from
-/// `styles/tokens.css` (plan §2), so the fix belongs there, not here.
+/// `styles/tokens.css`, so the fix belongs there, not here.
 ///
 /// Empty since 0.7.0. The two entries that lived here were light-mode
 /// `primary` (`#15803d`) on `surfaceSunken` and on its own wash; the web
@@ -271,7 +273,7 @@ String _report(List<_Row> rows) {
       ..writeln(
         'These are below AA, measured, and accepted for now. The colours are '
         'ported verbatim from `@figuredout/ui-web`, so the fix belongs in that '
-        'package first — see the plan, §2.',
+        'package first.',
       )
       ..writeln();
     for (final _Row row in waived) {

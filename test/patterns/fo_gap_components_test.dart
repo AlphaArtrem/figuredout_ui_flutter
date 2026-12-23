@@ -107,7 +107,7 @@ void main() {
         child: const FoStatCard(label: 'Cut today', value: '1,290'),
       );
 
-      // Rule 3.3 made concrete: mono uppercase names, mono tabular is.
+      // Rule 3 made concrete: mono uppercase names, mono tabular is.
       final Text label = tester.widget<Text>(find.text('CUT TODAY'));
       final Text value = tester.widget<Text>(find.text('1,290'));
       expect(label.style!.fontFamily, contains(FoTokens.fontMono));

@@ -169,7 +169,7 @@ void main() {
   });
 
   group('FoChartTheme', () {
-    /// G6. `fl_chart` animates its entry by default, and that animation
+    /// `fl_chart` animates its entry by default, and that animation
     /// ignores reduced-motion, leaves a line invisible in a background tab and
     /// in print, and makes screenshot tooling race it.
     test('the entry animation is off', () {

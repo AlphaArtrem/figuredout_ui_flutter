@@ -60,7 +60,7 @@ class FoAccountMenuButton extends StatelessWidget {
       child: PopupMenuButton<FoAccountMenuItem>(
         tooltip: name,
         // The button is named for the person, not for the one letter drawn on
-        // it: a screen reader should hear "Yash", not "Y".
+        // it: a screen reader should hear "Sam", not "S".
         icon: Semantics(
           label: name,
           excludeSemantics: true,

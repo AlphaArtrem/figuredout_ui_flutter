@@ -11,7 +11,7 @@ import '../tokens/fo_layout.dart';
 /// Every interactive Fo component composes this instead, so keyboard focus
 /// looks like one idea rather than five.
 ///
-/// The ring is painted through `foregroundDecoration` (rule §3.1): a child
+/// The ring is painted through `foregroundDecoration` (rule 1): a child
 /// that paints its own full-bleed background — a filled button, a tinted
 /// chip — would otherwise cover a ring drawn beneath it.
 ///

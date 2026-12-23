@@ -79,6 +79,42 @@ void main() {
     );
     expect(violations, isEmpty, reason: '\n${violations.join('\n')}\n');
   });
+
+  // Rule 6: tone is a soft fill, a tinted hairline and an icon, never a bar on
+  // the leading edge. Scanned as whole files because the value is often a
+  // ternary spread over several lines.
+  test('lib/src draws no border on the leading edge', () {
+    // Files whose leading-edge side is a grid line between cells, not a tone.
+    const Set<String> allowed = <String>{
+      'lib/src/patterns/fo_seam_grid.dart',
+    };
+    final RegExp leadingSide = RegExp(
+      r'\b(left|start):\s*[^,;]*?\bBorderSide\b(?!\.none)',
+    );
+
+    final List<String> violations = <String>[];
+    final Set<String> matched = <String>{};
+
+    for (final FileSystemEntity entity
+        in Directory('lib/src').listSync(recursive: true)) {
+      if (entity is! File || !entity.path.endsWith('.dart')) continue;
+      final String code =
+          entity.readAsLinesSync().map(_stripComment).join('\n');
+      for (final RegExpMatch match in leadingSide.allMatches(code)) {
+        matched.add(entity.path);
+        if (allowed.contains(entity.path)) continue;
+        final int line = code.substring(0, match.start).split('\n').length;
+        violations.add('${entity.path}:$line — a leading-edge BorderSide.');
+      }
+    }
+
+    expect(violations, isEmpty, reason: '\n${violations.join('\n')}\n');
+    expect(
+      matched,
+      containsAll(allowed),
+      reason: 'an allowlist entry no longer matches — delete it',
+    );
+  });
 }
 
 class _Ban {

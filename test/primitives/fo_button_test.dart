@@ -7,9 +7,9 @@ import '../support/pump.dart';
 
 void main() {
   group('FoButton', () {
-    /// G4. The web package learned this one the hard way: `primaryFg` in dark
-    /// mode is a near-black green, and on a light red it is unreadable. Luxe's
-    /// original used `surface` as the destructive foreground, which fails the
+    /// The web package learned this one the hard way: `primaryFg` in dark
+    /// mode is a near-black green, and on a light red it is unreadable. An earlier
+    /// version used `surface` as the destructive foreground, which fails the
     /// same way for the same reason.
     // One test per theme rather than a loop: MaterialApp animates a theme
     // change, so a second pump inside one test still reads the old ThemeData.
@@ -190,7 +190,7 @@ void main() {
   });
 
   /// Found by a consuming app on a phone at the largest system text size
-  /// (legal_app traps §56): "Open this matter" in Hindi, on a button already
+  /// "Open this record" in Hindi, on a button already
   /// the width of its card, read "यह मुक़दमा खो" with a fade — no overflow
   /// stripe, nothing in the console, just a label cut mid-word.
   group('FoButton label', () {

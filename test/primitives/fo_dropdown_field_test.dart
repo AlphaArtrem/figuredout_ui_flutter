@@ -160,7 +160,7 @@ void main() {
     });
   });
 
-  /// Found by a consuming app's accessibility tour (legal_app traps §110).
+  /// Found by a consuming app's accessibility tour.
   /// The field was an `isDense` `InputDecorator` around a `DropdownButton`, so
   /// the node that took the tap was one line of text — 24dp inside a field
   /// drawn 56dp tall — and with nothing chosen that node had no label at all.

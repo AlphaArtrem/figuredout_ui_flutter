@@ -26,8 +26,7 @@ class FoQuickReason {
 /// [quickReasons] are chips that fill the box with a sentence; typing over it
 /// is always allowed, and the chip whose text no longer matches lets go. The
 /// reason is **required** when [errorText] says so: the caller decides when a
-/// blank reason is an error (as soon as the box is empty, the redesign's
-/// rule), and keeps its confirm button off until it is not.
+/// blank reason is an error (as soon as the box is empty), and keeps its confirm button off until it is not.
 ///
 /// The text is the caller's [controller], so the reason survives a rebuild
 /// and the caller reads it when confirming.

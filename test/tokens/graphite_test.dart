@@ -4,15 +4,14 @@ import 'package:figuredout_ui/figuredout_ui.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-/// The Graphite dark palette against the checks it was chosen on — every row
-/// of the contrast table in the Luxe canvas's `notes/dark-themes.md`.
+/// The Graphite dark palette against the checks it was chosen on.
 ///
 /// Stricter than `contrast_test.dart`, which holds every palette to AA:
 /// body text at 7:1, hairlines that can be seen (1.5:1) and input rings that
 /// can be found (3:1, WCAG 1.4.11), real steps between surfaces (CIELAB ΔL*,
 /// because contrast ratios bunch up near black), and washes that read as
 /// pills (ΔE76 from the raised surface). If one fails, the palette has drifted
-/// from what its owner signed off.
+/// from what it was chosen to be.
 void main() {
   const FoColors g = FoColors.graphite;
   const FoChartColors charts = FoChartColors.graphite;

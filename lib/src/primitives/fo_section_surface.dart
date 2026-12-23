@@ -7,7 +7,7 @@ import 'fo_section_header.dart';
 
 /// A framed section: a titled card whose content runs edge to edge.
 ///
-/// This is the shape rule §3.1 exists for. The header sits above a full-width
+/// This is the shape rule 1 exists for. The header sits above a full-width
 /// divider, and the content below it is often a table that paints its own
 /// header row to the card's edges. Drawn with `decoration.border`, the card's
 /// hairline would disappear behind that row along the top edge. `FoCard` puts

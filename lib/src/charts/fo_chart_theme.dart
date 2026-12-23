@@ -16,7 +16,7 @@ abstract final class FoChartTheme {
   /// The height a chart gets when nobody says otherwise.
   static const double defaultHeight = 220;
 
-  /// **G6.** `fl_chart` animates its entry by default, and that animation
+  /// `fl_chart` animates its entry by default, and that animation
   /// ignores reduced-motion, leaves a line invisible in a background tab and
   /// in print, and makes screenshot tooling race it. Every chart in this
   /// package passes this.

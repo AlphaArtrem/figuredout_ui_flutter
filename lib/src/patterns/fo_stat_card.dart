@@ -7,7 +7,7 @@ import '../tokens/fo_tokens.dart';
 /// One figure, with its name above and an optional note below.
 ///
 /// The layout is deliberate: the **caption names the value and the value is
-/// the value**, which is rule §3.3 made concrete. The name is mono uppercase
+/// the value**, which is rule 3 made concrete. The name is mono uppercase
 /// so it recedes; the figure is mono tabular so a column of them aligns and
 /// so a changing number does not shift the ones beside it.
 ///

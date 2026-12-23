@@ -113,7 +113,7 @@ class _FoCardState extends State<FoCard> {
                 ? context.foShadows.hover
                 : context.foShadows.raised,
       ),
-      // Rule §3.1. The clip below means a child's own background would cover
+      // Rule 1. The clip below means a child's own background would cover
       // a border drawn in `decoration`; painting it in the foreground puts it
       // back on top where a hairline belongs.
       child: DecoratedBox(

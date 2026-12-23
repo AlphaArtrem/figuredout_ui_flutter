@@ -319,7 +319,7 @@ class _ExpandedShell extends StatelessWidget {
               label: navigationSemanticLabel,
               child: DecoratedBox(
                 decoration: BoxDecoration(color: context.foColors.surface),
-                // Rule §3.1: a selected tile paints its own ground to the full
+                // Rule 1: a selected tile paints its own ground to the full
                 // width of the column, so a trailing border in the same
                 // decoration as the fill would be covered wherever a tile is
                 // selected — a divider that disappears one row at a time.
@@ -399,7 +399,7 @@ class _ExpandedShell extends StatelessWidget {
 ///
 /// A desktop browser's scrollbar is hidden until the pointer is over it, so a
 /// list taller than its window just ended mid-row and nothing said that more
-/// followed (Luxe F51). While the list overflows, its scrollbar thumb is
+/// followed. While the list overflows, its scrollbar thumb is
 /// always visible, and a fade in the sidebar's own `surface` covers the bottom
 /// edge until the end is reached. Neither appears when everything fits.
 class _SidebarScroll extends StatefulWidget {
@@ -504,7 +504,7 @@ class _SidebarGroupLabel extends StatelessWidget {
         context.foSpacing.xs,
       ),
       // The mono uppercase caption names what follows rather than saying
-      // anything itself — rule §3.3.
+      // anything itself — rule 3.
       child: Text(label.toUpperCase(), style: context.foText.caption),
     );
   }

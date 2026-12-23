@@ -126,7 +126,7 @@ class FoMatrixTotalText extends StatelessWidget {
 
 /// A per-cell or per-row validation message in a `FoMatrixTable`.
 ///
-/// In `danger`, which carries its own ink — see rule §3.4 and gotcha G4.
+/// In `danger`, which carries its own ink — `dangerFg`, never `primaryFg`.
 class FoMatrixValidationText extends StatelessWidget {
   /// Creates a validation message.
   const FoMatrixValidationText(this.message, {super.key});

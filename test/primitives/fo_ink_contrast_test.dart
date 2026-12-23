@@ -12,7 +12,7 @@ import '../support/pump.dart';
 /// two components painted exactly that pair as text — the tertiary `FoButton`
 /// (every "Cancel" in a consuming app's sheets, 4.27:1) and
 /// `FoStatusChip.tone(primary)` (4.10:1). A consuming app's accessibility tour
-/// found them (legal_app traps §110). This reads the ink and the fill off the
+/// found them. This reads the ink and the fill off the
 /// rendered widget and composites the fill over every ground the component
 /// can sit on, so a waiver on a token cannot hide a failing component again.
 void main() {

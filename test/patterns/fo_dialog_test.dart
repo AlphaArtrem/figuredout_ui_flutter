@@ -52,7 +52,7 @@ Future<Future<bool>> _open(
 }
 
 void main() {
-  /// Found by a consuming app's browser-zoom sweep (legal_app W5): at 300%
+  /// Found by a consuming app's browser-zoom sweep: at 300%
   /// zoom a 1280x800 window is 427x237, and the dialog's own column
   /// overflowed (`fo_dialog.dart:117`) on twenty tour runs — the mark, the
   /// title, the message and two stacked buttons are taller than the window.

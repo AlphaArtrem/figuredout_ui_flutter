@@ -6,7 +6,7 @@ import '../support/pump.dart';
 
 /// What a screen reader is handed for the shell: each destination a named
 /// button that says whether it is the current one, inside a navigation
-/// container. Reported by Luxe (P4-3 / P4b-2) against the expanded sidebar.
+/// container. Reported by a consuming app against the expanded sidebar.
 
 const Size _expanded = Size(1280, 900);
 const Size _medium = Size(760, 900);
@@ -269,7 +269,7 @@ void main() {
       await pumpFo(
         tester,
         child: FoAccountMenuButton(
-          userName: 'Yash',
+          userName: 'Sam',
           items: <FoAccountMenuItem>[
             FoAccountMenuItem(
               label: 'Sign out',
@@ -282,10 +282,10 @@ void main() {
 
       expect(
         tester.getSemantics(find.byType(IconButton)),
-        isSemantics(label: 'Yash', isButton: true, hasTapAction: true),
+        isSemantics(label: 'Sam', isButton: true, hasTapAction: true),
       );
       // The drawn initial is decoration; it is not the name.
-      expect(find.bySemanticsLabel('Y'), findsNothing);
+      expect(find.bySemanticsLabel('S'), findsNothing);
       handle.dispose();
     });
 
@@ -298,7 +298,7 @@ void main() {
           theme: FoTheme.light(),
           home: Scaffold(
             appBar: FoShellAppBar(
-              title: 'Luxe',
+              title: 'Acme',
               actions: <Widget>[
                 IconButton(
                   icon: const Icon(Icons.sync),
@@ -307,7 +307,7 @@ void main() {
                 ),
               ],
               accountMenu: FoAccountMenuButton(
-                userName: 'Yash',
+                userName: 'Sam',
                 items: <FoAccountMenuItem>[
                   FoAccountMenuItem(
                     label: 'Sign out',
@@ -322,8 +322,8 @@ void main() {
       );
 
       expect(
-        tester.getSemantics(find.text('Luxe')),
-        isSemantics(label: 'Luxe', isHeader: true),
+        tester.getSemantics(find.text('Acme')),
+        isSemantics(label: 'Acme', isHeader: true),
       );
       expect(
         tester.getSemantics(find.byIcon(Icons.sync)),

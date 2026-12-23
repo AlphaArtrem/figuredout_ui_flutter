@@ -2,7 +2,7 @@
   "name": "figuredout_ui",
   "description": "The Flutter design system for FiguredOut apps \u2014 the sibling of @figuredout/ui-web.",
   "barrel": "package:figuredout_ui/figuredout_ui.dart",
-  "note": "Every symbol here must be reachable through the barrel. test/barrel_test.dart enforces it \u2014 see gotcha G8: the web package shipped ChartShell documented but unexported for months.",
+  "note": "Every symbol here must be reachable through the barrel. test/barrel_test.dart enforces it \u2014 the web package shipped ChartShell documented but unexported for months.",
   "groups": {
     "tokens": {
       "symbols": [

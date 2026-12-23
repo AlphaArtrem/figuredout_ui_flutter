@@ -24,7 +24,7 @@ class FoPageHeader extends StatelessWidget {
   final String title;
 
   /// A mono uppercase line above the title — a section, a breadcrumb, a state.
-  /// It *names* what follows, which is what mono uppercase is for (§3.3).
+  /// It *names* what follows, which is what mono uppercase is for (rule 3).
   final String? eyebrow;
 
   /// One or two sentences under the title.

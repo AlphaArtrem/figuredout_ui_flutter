@@ -4,7 +4,7 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  /// G2: `TextStyle(fontFamily: 'Geist')` without `package: 'figuredout_ui'`
+  /// `TextStyle(fontFamily: 'Geist')` without `package: 'figuredout_ui'`
   /// resolves against the *consuming app's* font manifest, finds nothing, and
   /// falls back to Roboto — with no warning, in the consuming app only, so it
   /// is invisible from inside this package. Flutter records the package by
@@ -65,7 +65,7 @@ void main() {
       expect(FoTheme.dark().extension<FoThemeExt>()?.colors, FoColors.dark);
     });
 
-    /// Rule §3.2: three elevation steps, painted by this package. Material's
+    /// Rule 2: three elevation steps, painted by this package. Material's
     /// own elevation draws a black shadow plus a primary-hued surface tint,
     /// both of which fight a tinted ground.
     test('every Material elevation is flat', () {
@@ -84,7 +84,7 @@ void main() {
       }
     });
 
-    /// Rule §3.5, and G5: the ladder, in the order that is its meaning. A
+    /// The surface ladder, in the order that is its meaning. A
     /// dialog sits on `surfaceRaised`, not on `surface`; a field is a hole.
     test('the surface ladder is wired to the right Material slots', () {
       final ThemeData theme = FoTheme.light();
@@ -167,7 +167,7 @@ void main() {
     });
   });
 
-  /// A consuming app's own script coverage (legal_app traps §52). These
+  /// A consuming app's own script coverage. These
   /// styles carry `package: 'figuredout_ui'`, and `TextStyle` applies the
   /// package in its `fontFamilyFallback` getter — so a fallback a consumer
   /// `apply`s afterwards is looked up in *this* package's manifest, is not
