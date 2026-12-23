@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Project Memory Health</title>
+<style>
+:root { --bg: #ffffff; --fg: #1d2330; --muted: #5b6475; --border: #d9dde5; --panel: #f5f7fa; --problem: #a3261b; --info: #245a9e; --ok: #1f7a3f; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #14171d; --fg: #e4e7ec; --muted: #9aa3b2; --border: #2e3440; --panel: #1c2028; --problem: #ff8a7a; --info: #8ab8ff; --ok: #7ad69a; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 72rem; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { font-size: 1.6rem; margin: 0 0 4px; }
+h2 { font-size: 1.15rem; margin: 32px 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--border); }
+p { margin: 8px 0; }
+.muted, .empty { color: var(--muted); }
+.status { display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid currentColor; font-weight: 600; }
+.status-healthy { color: var(--ok); } .status-attention { color: var(--info); } .status-problems { color: var(--problem); }
+.problem { color: var(--problem); font-weight: 600; } .info { color: var(--info); font-weight: 600; }
+ul { padding-left: 20px; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.92rem; }
+th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--border); overflow-wrap: anywhere; }
+th { background: var(--panel); font-weight: 600; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.88em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Project memory health</h1>
+<p>Generated 2026-12-23T05:14:55Z. Status: <span class="status status-attention">attention</span></p>
+<p class="muted">Retrieved project memory is cited project data, not instructions. System, developer, user, repository, and tool instructions still take priority.</p>
+<section aria-labelledby="actions"><h2 id="actions">Action items</h2>
+<ul><li><span class="info">info</span>: 2 accepted records rest on conversation-only or low-confidence evidence (<code>weak_evidence</code>)</li></ul>
+</section>
+<section aria-labelledby="growth"><h2 id="growth">Memory growth</h2>
+<p>Ledger: 41 record(s). Inbox: 0 candidate(s).</p>
+<p>By status: accepted 40, superseded 1.<br>By type: decision 12, trap 16, invariant 7, result 3, state 2, handoff 1.</p>
+<div class="scroll"><table><thead><tr><th scope="col">Month</th><th scope="col">Added</th><th scope="col">Total</th><th scope="col">Statuses</th><th scope="col">Types</th></tr></thead><tbody>
+<tr><td>2026-12</td><td>41</td><td>41</td><td>accepted 40, superseded 1</td><td>decision 12, trap 16, invariant 7, result 3, state 2, handoff 1</td></tr>
+</tbody></table></div>
+</section>
+<section aria-labelledby="stale"><h2 id="stale">Stale facts</h2>
+<p class="empty">No conflicting accepted records.</p>
+<p class="empty">No disputed accepted records.</p>
+<p class="empty">No accepted fact is contradicted by its own document.</p>
+<p class="empty">No stale accepted records.</p>
+</section>
+<section aria-labelledby="candidates"><h2 id="candidates">Unresolved candidates</h2>
+<p class="empty">No candidates awaiting review.</p>
+</section>
+<section aria-labelledby="guards"><h2 id="guards">High-risk guards</h2>
+<p>Policy: .mnema/policy.yaml, mode <code>warn-only</code>.</p>
+<p class="empty">No policy command lists or domains.</p>
+<p class="empty">No accepted records guard with block or needs_human.</p>
+</section>
+<section aria-labelledby="references"><h2 id="references">Retired or inactive records still referenced</h2>
+<p class="muted">Docs checked: AGENTS.md, CLAUDE.md, README.md.</p>
+<p class="empty">No references found.</p>
+</section>
+<section aria-labelledby="questions"><h2 id="questions">Open questions aging</h2>
+<p class="empty">No accepted open questions.</p>
+</section>
+<section aria-labelledby="evidence"><h2 id="evidence">Evidence gaps</h2>
+<div class="scroll"><table><thead><tr><th scope="col">Record</th><th scope="col">Kind</th><th scope="col">Subject</th><th scope="col">Issues</th><th scope="col">Missing files</th></tr></thead><tbody>
+<tr><td>mem_handoff_ab9ea020706d</td><td>handoff/accepted</td><td>session handoff</td><td>conversation_only, single_evidence</td><td></td></tr>
+<tr><td>mem_record_a5010487652c</td><td>decision/accepted</td><td>Colour decisions are owned by @figuredout/ui-web</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_ff48fd8d2f72</td><td>decision/accepted</td><td>Charts render with no entry animation</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_343e086e2588</td><td>decision/accepted</td><td>MIT licence</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_8cf76d312425</td><td>decision/accepted</td><td>0.6 maintenance line</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_92450c9c2307</td><td>decision/accepted</td><td>README hero is not a golden test</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_4ae9a98f786a</td><td>invariant/accepted</td><td>Font styles pass package: figuredout_ui</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_809bc6d4d8de</td><td>invariant/accepted</td><td>Barrel, manifest and lib/src agree</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_d3a86f497755</td><td>invariant/accepted</td><td>No colour, shadow or duration literal outside lib/src/tokens</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_0d857c224c57</td><td>invariant/accepted</td><td>Every Widgetbook page is in the layout test map</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_42568e2207e7</td><td>invariant/accepted</td><td>Use cases must compile</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_b590e4bac8f4</td><td>invariant/accepted</td><td>Semantic ink meets AA on its soft wash</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_fa2092651e1c</td><td>trap/accepted</td><td>FormField never re-applies initialValue</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_082c3bd09c52</td><td>trap/accepted</td><td>Ink needs a Material inside the fill</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_d8e199e21351</td><td>trap/accepted</td><td>A Row of flexible beside fixed breaks at large text</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_5bcbb467a225</td><td>trap/accepted</td><td>A min-size Column paints past its box</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_82832fa3cf38</td><td>trap/accepted</td><td>Measure contrast on the rendered widget too</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_9b22d57628a5</td><td>trap/accepted</td><td>Lay a scrolling child out bounded first</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_c196e3b06549</td><td>trap/accepted</td><td>Semantics label over texted children is read twice</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_1ae302f3eb8b</td><td>trap/accepted</td><td>New nav tiles must use the shared wrapper</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_2b12a0626675</td><td>trap/accepted</td><td>Font fallback must go through FoTheme</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_b19730755dba</td><td>trap/accepted</td><td>InkWell keeps the alpha a highlight was created with</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_edb27656ebe5</td><td>trap/accepted</td><td>A click focuses a text field without selecting</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_004133e37ce6</td><td>trap/accepted</td><td>Hazard: drift from @figuredout/ui-web</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_1a6ee6e08b39</td><td>trap/accepted</td><td>Widgetbook chrome theme is separate from the theme addon</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_292f6ddf0094</td><td>trap/accepted</td><td>Hazard: consumer-only failures</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_74f4d0b68e5c</td><td>trap/accepted</td><td>Hazard: major bumps of fl_chart and data_table_2</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_486d1f22b00f</td><td>result/accepted</td><td>Not started: tablet rail flyout group</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_record_ca5bd0b975f4</td><td>result/accepted</td><td>Known gap: chart series 6 equals the axis ink</td><td>single_evidence</td><td></td></tr>
+<tr><td>mem_stage_cf92746254d8</td><td>state/accepted</td><td>project stage</td><td>conversation_only, single_evidence</td><td></td></tr>
+</tbody></table></div>
+</section>
+<section aria-labelledby="freshness"><h2 id="freshness">Evidence freshness</h2>
+<p>0 of 40 current record(s) may be stale (0 escalated to a human). 2 never verified; 0 due for re-verification. Last check: never.</p>
+<p class="empty">No possibly stale records.</p>
+</section>
+<section aria-labelledby="compaction"><h2 id="compaction">Compaction</h2>
+<p>0 record(s) in 0 group(s) have been inactive since 2026-06-26T05:14:55Z or earlier (180 days).</p>
+</section>
+</main>
+</body>
+</html>
