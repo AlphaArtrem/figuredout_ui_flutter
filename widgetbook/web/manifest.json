@@ -1,12 +1,12 @@
 {
-    "name": "figuredout_ui_widgetbook",
-    "short_name": "figuredout_ui_widgetbook",
+    "name": "FiguredOut UI",
+    "short_name": "FiguredOut UI",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#EEF2F5",
+    "theme_color": "#EEF2F5",
+    "description": "Live components and guides for FiguredOut UI (figuredout_ui), a Flutter design system.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {

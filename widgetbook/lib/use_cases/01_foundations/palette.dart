@@ -19,7 +19,7 @@ class Palette extends StatelessWidget {
           'the "Dark · Graphite" theme to see the alternative dark palette. '
           'Every ratio below is '
           'measured at render time, so a token change shows up here at the '
-          'same moment it shows up in docs/contrast-report.md.',
+          'same moment it shows up in doc/contrast-report.md.',
       children: <Widget>[
         DocSection(
           title: 'The surface ladder',
@@ -232,7 +232,7 @@ class _Swatch extends StatelessWidget {
   }
 }
 
-/// G10: semantic ink is measured against its soft wash composited over the
+/// Semantic ink is measured against its soft wash composited over the
 /// surface, not against the surface. That composite is what a chip or an info
 /// banner actually produces, and it is where the web package found
 /// `--color-success` failing AA.

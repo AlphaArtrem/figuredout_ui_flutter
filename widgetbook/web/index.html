@@ -18,19 +18,43 @@
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Live components and guides for FiguredOut UI (figuredout_ui), a Flutter design system.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#EEF2F5">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#030A0E">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FiguredOut UI">
+  <meta property="og:description" content="Live components and guides for figuredout_ui, a Flutter design system.">
+  <meta property="og:url" content="https://alphaartrem.github.io/figuredout_ui_flutter/">
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="figuredout_ui_widgetbook">
+  <meta name="apple-mobile-web-app-title" content="FiguredOut UI">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>figuredout_ui_widgetbook</title>
+  <title>FiguredOut UI</title>
   <link rel="manifest" href="manifest.json">
+
+  <!-- Widgetbook hardcodes its app title as "Widgetbook", which Flutter writes
+       to the tab on every rebuild. Put the site's name back. -->
+  <script>
+    (function () {
+      var title = "FiguredOut UI";
+      new MutationObserver(function () {
+        if (document.title !== title) document.title = title;
+      }).observe(document.head, { childList: true, subtree: true, characterData: true });
+    })();
+  </script>
+  <style>
+    body { background: #EEF2F5; }
+    @media (prefers-color-scheme: dark) { body { background: #030A0E; } }
+  </style>
 </head>
 <body>
   <!--

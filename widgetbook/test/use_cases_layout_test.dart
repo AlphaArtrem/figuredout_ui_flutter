@@ -1,4 +1,9 @@
 import 'package:figuredout_ui/figuredout_ui.dart';
+import 'package:figuredout_ui_widgetbook/guides/accessibility.dart';
+import 'package:figuredout_ui_widgetbook/guides/choosing_component.dart';
+import 'package:figuredout_ui_widgetbook/guides/design_rules.dart';
+import 'package:figuredout_ui_widgetbook/guides/getting_started.dart';
+import 'package:figuredout_ui_widgetbook/guides/introduction.dart';
 import 'package:figuredout_ui_widgetbook/use_cases/01_foundations/elevation.dart';
 import 'package:figuredout_ui_widgetbook/use_cases/01_foundations/motion.dart';
 import 'package:figuredout_ui_widgetbook/use_cases/01_foundations/palette.dart';
@@ -31,7 +36,7 @@ import 'package:flutter_test/flutter_test.dart';
 /// and the only symptom is a yellow-and-black stripe nobody scrolls to.
 ///
 /// Each page is pumped at all three window classes, in both themes, and any
-/// overflow is a failure.
+/// overflow is a failure. The guide pages are here too.
 ///
 /// **This map is hand-maintained, and that is its weak spot.** A use case can
 /// be written, generated into the Widgetbook and compiled by the web build
@@ -40,6 +45,11 @@ import 'package:flutter_test/flutter_test.dart';
 /// notices when it did not happen.
 void main() {
   final Map<String, Widget> pages = <String, Widget>{
+    'Introduction': const IntroductionGuide(),
+    'GettingStarted': const GettingStartedGuide(),
+    'DesignRules': const DesignRulesGuide(),
+    'ChoosingComponent': const ChoosingComponentGuide(),
+    'Accessibility': const AccessibilityGuide(),
     'Palette': const Palette(),
     'Type': const TypeRamp(),
     'Spacing': const SpacingRuler(),

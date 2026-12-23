@@ -96,7 +96,7 @@ class _Steps extends StatelessWidget {
   }
 }
 
-/// Rule §3.1 / G3, shown rather than described: a `ClipRRect`-clipped child
+/// The hairline rule, shown rather than described: a `ClipRRect`-clipped child
 /// that paints a full-bleed band covers the parent's `decoration.border` along
 /// that edge. The same card is drawn twice — the left one uses
 /// `decoration.border` and loses its top hairline; the right one uses

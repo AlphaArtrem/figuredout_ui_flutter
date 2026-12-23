@@ -77,7 +77,10 @@ class DocSection extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
-          Text(title.toUpperCase(), style: context.foText.caption),
+          Semantics(
+            header: true,
+            child: Text(title.toUpperCase(), style: context.foText.caption),
+          ),
           SizedBox(height: context.foSpacing.md),
           child,
         ],
@@ -90,7 +93,7 @@ class DocSection extends StatelessWidget {
 ///
 /// `test/tokens/contrast_test.dart` in the library is the authority — it
 /// measures every pair, asserts the thresholds and generates
-/// `docs/contrast-report.md`. This copy exists so the palette can print the
+/// `doc/contrast-report.md`. This copy exists so the palette can print the
 /// number beside the swatch it belongs to; if the two ever disagree, the test
 /// is right.
 double contrastRatio(Color a, Color b) {

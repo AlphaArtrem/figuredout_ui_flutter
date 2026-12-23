@@ -43,7 +43,7 @@ class _SwitchTilesState extends State<SwitchTiles> {
               FoSwitchTile(
                 value: _required,
                 title: 'Required',
-                semanticLabel: 'Insurer is a required field',
+                semanticLabel: 'Supplier is a required field',
                 onChanged: (bool value) => setState(() => _required = value),
               ),
               SizedBox(height: context.foSpacing.md),
@@ -63,12 +63,12 @@ class _SwitchTilesState extends State<SwitchTiles> {
             children: <Widget>[
               const FoSwitchTile(
                 value: true,
-                title: 'Manage the firm’s lists',
-                subtitle: 'Edit courts, locations, case types and stages.',
+                title: 'Manage the shared lists',
+                subtitle: 'Edit categories, locations and stages.',
                 onChanged: null,
                 lock: FoSwitchTileLock(
                   label: 'Always on',
-                  reason: 'The Principal keeps this, so the firm can never '
+                  reason: 'The owner keeps this, so a team can never '
                       'lock itself out.',
                 ),
               ),
@@ -77,7 +77,7 @@ class _SwitchTilesState extends State<SwitchTiles> {
                 value: false,
                 title: 'Two-factor sign-in',
                 onChanged: null,
-                lock: FoSwitchTileLock(label: 'Set by your firm'),
+                lock: FoSwitchTileLock(label: 'Set by your organisation'),
               ),
               SizedBox(height: context.foSpacing.md),
               Text(
