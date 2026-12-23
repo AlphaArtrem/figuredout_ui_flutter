@@ -1,10 +1,19 @@
 name: figuredout_ui
 description: >-
-  The Flutter design system for FiguredOut apps — the sibling of the React
-  package @figuredout/ui-web. Tokens, theme and components, no app data.
+  FiguredOut UI: a presentational Flutter design system with tokens, light and
+  dark themes, components and charts. Props in, callbacks out.
 version: 0.8.2
 publish_to: 'none'
+homepage: https://alphaartrem.github.io/figuredout_ui_flutter/
 repository: https://github.com/AlphaArtrem/figuredout_ui_flutter
+issue_tracker: https://github.com/AlphaArtrem/figuredout_ui_flutter/issues
+documentation: https://alphaartrem.github.io/figuredout_ui_flutter/
+topics:
+  - design-system
+  - ui
+  - widgets
+  - theme
+  - charts
 
 environment:
   sdk: '>=3.3.0 <4.0.0'
@@ -18,7 +27,7 @@ dependencies:
   # proportionally or scroll a fixed header, both of which a table of
   # production rows needs.
   data_table_2: ^2.5.14
-  # The chart renderer. Note G6: its entry animation ignores reduced-motion
+  # The chart renderer. Its entry animation ignores reduced-motion
   # and leaves a line invisible in a background tab, in print and to
   # screenshot tooling, so every FoChart passes Duration.zero.
   fl_chart: ^0.69.2
