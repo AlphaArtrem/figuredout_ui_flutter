@@ -30,7 +30,7 @@ dependencies:
   # The chart renderer. Its entry animation ignores reduced-motion
   # and leaves a line invisible in a background tab, in print and to
   # screenshot tooling, so every FoChart passes Duration.zero.
-  fl_chart: ^0.69.2
+  fl_chart: ^1.3.2
   flutter:
     sdk: flutter
   # Compact and grouped number formatting on axes and tooltips.
