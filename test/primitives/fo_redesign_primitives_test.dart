@@ -180,6 +180,41 @@ void main() {
   });
 
   group('FoNumberField', () {
+    // `InputDecoration.collapsed` clears only `border`; the theme's enabled,
+    // focused and disabled borders still painted a second box inside the
+    // count box.
+    for (final bool enabled in <bool>[true, false]) {
+      testWidgets('a count box draws one border, not two (enabled: $enabled)', (
+        WidgetTester tester,
+      ) async {
+        await pumpFo(
+          tester,
+          child: FoNumberField(
+            value: 0,
+            onChanged: (_) {},
+            semanticLabel: 'Packed, size M',
+            showSteppers: false,
+            enabled: enabled,
+          ),
+        );
+        void expectBare() {
+          final InputDecoration d = tester
+              .widget<InputDecorator>(find.byType(InputDecorator))
+              .decoration;
+          expect(d.filled, isFalse);
+          expect(d.enabledBorder, InputBorder.none);
+          expect(d.focusedBorder, InputBorder.none);
+          expect(d.disabledBorder, InputBorder.none);
+        }
+
+        expectBare();
+        if (!enabled) return;
+        await tester.tap(find.byType(TextField));
+        await tester.pump();
+        expectBare();
+      });
+    }
+
     Widget field({
       required int value,
       required ValueChanged<int> onChanged,

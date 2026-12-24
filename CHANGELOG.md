@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- **`FoNumberField` draws one box, not two.** `InputDecoration.collapsed` clears only `border`, so
+  the theme's enabled, focused and disabled borders and its fill still painted a second box inside
+  the count box. The outer box keeps the hairline, the focus ring and the warning and danger rings.
+
 ## 0.8.2
 
 Two layout fixes to `FoDataTable(sizing: content)` that Luxe found moving onto it. Only `content`
