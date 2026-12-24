@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.8.3
+
+One visual fix Luxe found in its UX review. **No API changes.**
 
 ### Fixed
 
