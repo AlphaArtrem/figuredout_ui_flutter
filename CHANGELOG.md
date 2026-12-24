@@ -33,6 +33,16 @@ The first open-source release. No component changed its look or its API.
 
 - Internal documents and an app-specific migration guide.
 
+## [0.8.3] - 2026-12-24
+
+One visual fix. **No API changes.**
+
+### Fixed
+
+- **`FoNumberField` draws one box, not two.** `InputDecoration.collapsed` clears only `border`, so
+  the theme's enabled, focused and disabled borders and its fill still painted a second box inside
+  the count box. The outer box keeps the hairline, the focus ring and the warning and danger rings.
+
 ## [0.8.2] - 2026-11-15
 
 Two layout fixes to `FoDataTable(sizing: content)`. Only `content` changes; `fill` is untouched.
@@ -771,7 +781,8 @@ Known: light-mode `primary` (`#15803d`) is below AA on two grounds: 4.16:1 on `s
 and 4.11:1 on its own 12% wash over `surface`. Both are waived and documented in the contrast
 report. The colours are ported verbatim, so the fix belongs in `@figuredout/ui-web` first.
 
-[Unreleased]: https://github.com/AlphaArtrem/figuredout_ui_flutter/compare/v0.8.2...HEAD
+[Unreleased]: https://github.com/AlphaArtrem/figuredout_ui_flutter/compare/v0.8.3...HEAD
+[0.8.3]: https://github.com/AlphaArtrem/figuredout_ui_flutter/compare/v0.8.2...v0.8.3
 [0.8.2]: https://github.com/AlphaArtrem/figuredout_ui_flutter/compare/v0.8.1...v0.8.2
 [0.8.1]: https://github.com/AlphaArtrem/figuredout_ui_flutter/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/AlphaArtrem/figuredout_ui_flutter/compare/v0.7.4...v0.8.0

@@ -2,7 +2,7 @@ name: figuredout_ui
 description: >-
   FiguredOut UI: a presentational Flutter design system with tokens, light and
   dark themes, components and charts. Props in, callbacks out.
-version: 0.8.2
+version: 0.8.3
 publish_to: 'none'
 homepage: https://alphaartrem.github.io/figuredout_ui_flutter/
 repository: https://github.com/AlphaArtrem/figuredout_ui_flutter

@@ -218,7 +218,18 @@ class _FoNumberFieldState extends State<FoNumberField> {
             fontSize: FoNumberField._countSize,
             fontWeight: FontWeight.w600,
           ),
-          decoration: const InputDecoration.collapsed(hintText: null),
+          // The box around this field is the only one drawn. `collapsed`
+          // clears `border` alone and the theme's other borders and fill
+          // still apply, so each is switched off here.
+          decoration: const InputDecoration(
+            isCollapsed: true,
+            filled: false,
+            contentPadding: EdgeInsets.zero,
+            border: InputBorder.none,
+            enabledBorder: InputBorder.none,
+            focusedBorder: InputBorder.none,
+            disabledBorder: InputBorder.none,
+          ),
           onChanged: _onTyped,
         ),
       ),
