@@ -236,7 +236,7 @@ void main() {
       });
     }
 
-    /// Found by a consuming app's accessibility tour (legal_app traps §110):
+    /// Found by a consuming app's accessibility tour:
     /// at 300% text on a phone the header and the pinned footer alone were
     /// taller than the sheet, the column overflowed by up to 287 points, and
     /// the invite sheet's own "Send invitation" was below the screen's edge.
@@ -419,7 +419,7 @@ void main() {
     });
   });
 
-  // Found in Luxe (D-1): typing the first digit into the New order quantity
+  // Found in a consuming app: typing the first digit into a quantity
   // grid slid the whole form. Anything in the body or the footer that changed
   // size relaid the surface out, the surface measured the scrolling body at
   // its natural (unbounded) height first, and a scroll view laid out with

@@ -56,8 +56,8 @@ enum FoButtonSize {
 /// that is unreadable. The web package learned this one the hard way.
 ///
 /// **Focus is the ring, not a border swap.** Material's default is a tinted
-/// overlay, and Luxe's original drew a 2dp rule in the button's own
-/// foreground — a second focus vocabulary either way. This composes
+/// overlay, and a 2dp rule in the button's own foreground would be a second
+/// focus vocabulary too. This composes
 /// [FoFocusRing] so a focused button looks like every other focused thing.
 class FoButton extends StatelessWidget {
   /// Creates a button.
@@ -166,7 +166,7 @@ class FoButton extends StatelessWidget {
           background: c.primary,
           border: BorderSide.none,
         ),
-      // G4: danger's own ink, not primaryFg and not surface.
+      // Danger's own ink, not primaryFg and not surface.
       FoButtonVariant.destructive => _Palette(
           foreground: c.dangerFg,
           background: c.danger,

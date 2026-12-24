@@ -146,7 +146,8 @@ void main() {
         ),
       );
 
-      // Rule 6, and the reason this is a component: `docs/components.md` has
+      // The surface ladder, and the reason this is a component:
+      // `COMPONENT_GUIDE.md` has
       // reserved `surfaceSunken` for a segmented-control track since before one
       // existed. Emphasis comes from being on a different step of the ladder,
       // never from a lighter colour.
@@ -305,7 +306,7 @@ void main() {
 
   group('FoSegmentedControl in dark', () {
     // `surface` on `surfaceSunken` is 1.1:1 in Ink Sky, so the choice was
-    // carried by the label weight alone (Luxe, Android QA #14).
+    // carried by the label weight alone (found on an Android device).
     for (final FoDarkPalette palette in FoDarkPalette.values) {
       testWidgets('the selected segment is plainly marked in ${palette.name}', (
         WidgetTester tester,

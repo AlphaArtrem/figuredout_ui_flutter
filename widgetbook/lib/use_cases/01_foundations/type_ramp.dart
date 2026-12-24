@@ -128,7 +128,7 @@ class _TabularProof extends StatelessWidget {
   }
 }
 
-/// G2: without `package: 'figuredout_ui'` a family resolves against the
+/// Without `package: 'figuredout_ui'` a family resolves against the
 /// consuming app's manifest and falls back to Roboto, silently. The resolved
 /// family is printed here so the fallback is visible rather than merely
 /// asserted in a test the consuming app never runs.

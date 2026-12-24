@@ -216,7 +216,7 @@ Widget buildShells(BuildContext context) => const Shells();
 )
 Widget buildShellAppBar(BuildContext context) => Scaffold(
       appBar: FoShellAppBar(
-        title: 'Luxe',
+        title: 'Acme',
         // Ambient state for the app as a whole — a sync indicator, an
         // environment tag — sits beside the title rather than among the
         // actions on the right.

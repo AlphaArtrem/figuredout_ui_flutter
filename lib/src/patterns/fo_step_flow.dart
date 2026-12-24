@@ -228,8 +228,8 @@ class FoStepper extends StatelessWidget {
 
 /// The frame of a short task flow — choose, count, check — at every width.
 ///
-/// **One flow, two presentations, chosen by width** (the redesign's first
-/// rule: recording work is the same three steps everywhere):
+/// **One flow, two presentations, chosen by width** (recording work is
+/// the same three steps everywhere):
 ///
 /// * **Wide** — a dialog over the list it was opened from: a header with the
 ///   [eyebrow], [title], [subtitle] and a close button; the full [FoStepper]

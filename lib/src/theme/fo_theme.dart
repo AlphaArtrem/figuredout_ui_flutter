@@ -164,7 +164,7 @@ abstract final class FoTheme {
       ),
       // Left to Material this is elevation 3 over a tinted surface, which is
       // the one place in the app a shadow would appear that FoShadows did not
-      // paint — rule §3.2. The bar is chrome beside the page, so it takes the
+      // paint — rule 2. The bar is chrome beside the page, so it takes the
       // same resting surface the sidebar does.
       navigationBarTheme: NavigationBarThemeData(
         backgroundColor: c.surface,

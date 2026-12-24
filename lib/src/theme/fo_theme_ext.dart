@@ -117,7 +117,7 @@ class FoThemeExt extends ThemeExtension<FoThemeExt> {
 /// [inkSky] is the default and stays identical to `@figuredout/ui-web`'s
 /// dark scheme — parity with it is this package's rule. [graphite] is an
 /// alternative an app opts into: neutral greys, the light theme's teal, and
-/// opaque washes, chosen by Luxe after its floor found ink/sky hard to read.
+/// opaque washes, for where ink/sky proved hard to read on a shop floor.
 enum FoDarkPalette {
   /// The web package's dark: ink ground, sky primary.
   inkSky(FoColors.dark, FoChartColors.dark),

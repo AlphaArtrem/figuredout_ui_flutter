@@ -3,7 +3,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 
-/// G8: a barrel can silently omit an export.
+/// A barrel can silently omit an export.
 ///
 /// The web package shipped `ChartShell` documented in its manifest and missing
 /// from `src/charts/index.ts` for months — documented, tested, and unreachable.

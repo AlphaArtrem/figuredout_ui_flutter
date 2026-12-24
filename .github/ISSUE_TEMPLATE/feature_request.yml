@@ -1,0 +1,22 @@
+name: Component request
+description: Ask for a new component or a change to one
+labels: [enhancement]
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: What are you building and what is missing?
+    validations:
+      required: true
+  - type: textarea
+    id: existing
+    attributes:
+      label: Existing component considered
+      description: Which existing components did you try, and why do they not fit?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed API or behaviour

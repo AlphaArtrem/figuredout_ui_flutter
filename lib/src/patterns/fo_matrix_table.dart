@@ -408,11 +408,11 @@ class _PinnedLeadingMatrix extends StatelessWidget {
 
 /// The rounded, hairlined surface the grid sits in.
 ///
-/// G3, and rule §3.1: the header row and the summary row paint their own
+/// Rule 1: the header row and the summary row paint their own
 /// background to the frame's edges inside the clip, so a border in the same
 /// decoration as the fill loses its top and bottom edges. The symptom is a
 /// grid missing one line along the top — which is exactly how the pinned
-/// leading column shipped in Luxe. The same fix `FoDataTable` carries.
+/// leading column once shipped. The same fix `FoDataTable` carries.
 class _MatrixFrame extends StatelessWidget {
   const _MatrixFrame({required this.child});
 
@@ -477,7 +477,7 @@ class _MatrixGroupRow extends StatelessWidget {
             ),
           ),
           // The caption style names the columns rather than stating a value,
-          // which is what this band is for — rule §3.3.
+          // which is what this band is for — rule 3.
           child: Text(label, style: context.foText.caption),
         ),
       ],

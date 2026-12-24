@@ -311,7 +311,7 @@ class _WideTable<T> extends StatelessWidget {
       horizontalMargin: context.foSpacing.lg,
       // The header is a well the column names sit in — the sunken step. It is
       // also a full-bleed band, which is why the frame's hairline below has to
-      // be a foreground decoration (rule §3.1).
+      // be a foreground decoration (rule 1).
       headingRowColor: WidgetStatePropertyAll<Color>(
         context.foColors.surfaceSunken,
       ),
@@ -359,7 +359,7 @@ class _WideTable<T> extends StatelessWidget {
                   color: context.foColors.surface,
                   borderRadius: radius,
                 ),
-                // G3, and the reason this is not `Border.all` in the
+                // Rule 1, and the reason this is not `Border.all` in the
                 // decoration above: the heading row paints its own background
                 // to the frame's edges inside the clip, so a border underneath
                 // it loses its top edge. The symptom is a table missing one
@@ -398,7 +398,7 @@ class _WideTable<T> extends StatelessWidget {
 ///
 /// Not `DataTable2`, whose body is a vertical scroll view and so needs a
 /// bounded height. Every part is a plain box: a heading band on the sunken
-/// step, rows with a hairline above them (a foreground decoration, rule §3.1),
+/// step, rows with a hairline above them (a foreground decoration, rule 1),
 /// the whole row the target, the open row on `primarySoft`.
 class _ContentTable<T> extends StatelessWidget {
   const _ContentTable({
@@ -468,7 +468,7 @@ class _ContentTable<T> extends StatelessWidget {
     final Widget label = switch (column.label) {
       Text(:final String? data, :final TextAlign? textAlign)
           when data != null =>
-        // Mono captions are uppercase (rule §3.3) and a heading may take two
+        // Mono captions are uppercase (rule 3) and a heading may take two
         // lines before it is cut, so a long word wraps instead of vanishing.
         Text(
           data.toUpperCase(),
@@ -647,7 +647,7 @@ class _ContentTable<T> extends StatelessWidget {
                   color: context.foColors.surface,
                   borderRadius: radius,
                 ),
-                // Rule §3.1: the heading band paints to the frame's edges
+                // Rule 1: the heading band paints to the frame's edges
                 // inside the clip, so the hairline is a foreground decoration.
                 child: DecoratedBox(
                   position: DecorationPosition.foreground,

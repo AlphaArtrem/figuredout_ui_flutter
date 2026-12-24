@@ -1,0 +1,45 @@
+name: Bug report
+description: Something renders or behaves wrongly
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Installed version or commit
+      description: Package version, or the git commit if installed from GitHub.
+    validations:
+      required: true
+  - type: input
+    id: flutter
+    attributes:
+      label: Flutter version
+      description: The first line of `flutter --version`.
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      description: Android, iOS, web, macOS, Windows or Linux, with the OS or browser version.
+    validations:
+      required: true
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      options: [Light, Dark, Graphite, All]
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Widgetbook link or minimal reproduction
+      description: A link to the Widgetbook use case, or a minimal repo or snippet.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behaviour
+    validations:
+      required: true

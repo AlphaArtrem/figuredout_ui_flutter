@@ -225,7 +225,7 @@ class _TableContent extends StatelessWidget {
 
     return DecoratedBox(
       decoration: BoxDecoration(borderRadius: radius),
-      // Rule §3.1: the heading row paints its own ground to the frame's edges
+      // Rule 1: the heading row paints its own ground to the frame's edges
       // inside the clip, so the frame's hairline goes on top of it.
       child: DecoratedBox(
         position: DecorationPosition.foreground,

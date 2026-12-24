@@ -17,7 +17,7 @@ import 'fo_form_scope.dart';
 ///
 /// It sits on `surfaceRaised` (via [FoCardTone.raised]) because a presented
 /// form covers the page. The header rule and the footer rule are full-bleed
-/// children, which is exactly the case rule §3.1 covers — `FoCard` keeps its
+/// children, which is exactly the case rule 1 covers — `FoCard` keeps its
 /// hairline on top of them.
 ///
 /// **When the header and footer alone do not leave the body room, the whole
@@ -352,7 +352,7 @@ class _RenderSurfaceLayout extends RenderBox
     // of its content has nothing to scroll and corrects its offset to 0, so
     // measuring a scrolled body that way, on every relayout of the surface,
     // sent it to the top whenever anything in the body or the footer changed
-    // size (Luxe D-1: the first digit typed into a quantity grid).
+    // size (found in a consuming app: the first digit typed into a quantity grid).
     if (left >= floor) {
       // The ordinary form: pinned header and footer, the body in between.
       return (header, size(_body, rest).height, footer);

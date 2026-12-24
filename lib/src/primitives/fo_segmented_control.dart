@@ -20,8 +20,8 @@ import 'fo_focus_ring.dart';
 /// **The track is `surfaceSunken` and the selected segment is `surface`.**
 /// In dark, where those are 1.1:1 apart, it is `surfaceRaised` with a 1dp
 /// `edgeStrong` hairline instead.
-/// That is rule 6 read literally: the track is a hole and the current segment
-/// rests in it. `docs/components.md` has reserved
+/// That is the surface ladder read literally: the track is a hole and the current segment
+/// rests in it. `COMPONENT_GUIDE.md` has reserved
 /// `surfaceSunken` for "segmented-control tracks" since before this existed —
 /// the token was waiting for the component.
 ///
@@ -183,9 +183,9 @@ class _Segment extends StatelessWidget {
                 vertical: context.foSpacing.xs,
               ),
               decoration: BoxDecoration(
-                // The selected segment *rests* in the hole. Rule 6: never a
-                // lighter surface for emphasis — this one is emphatic because
-                // it is on a different step of the ladder, not because it is
+                // The selected segment *rests* in the hole. Never a lighter
+                // surface for emphasis — this one is emphatic because it is
+                // on a different step of the ladder, not because it is
                 // brighter.
                 //
                 // In dark, `surface` on `surfaceSunken` is 1.1:1 and the

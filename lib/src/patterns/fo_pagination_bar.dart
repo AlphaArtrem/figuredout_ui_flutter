@@ -33,9 +33,9 @@ import '../tokens/fo_tokens.dart';
 /// could not hold it and still leave the track three tiles. Pass none of them
 /// and the bar is exactly what it was.
 ///
-/// The arrows stay icon-only at every width — Luxe's original never grew a
-/// visible "Previous" / "Next" label, and adding one now would mean new
-/// required copy this design does not otherwise need.
+/// The arrows stay icon-only at every width — a visible
+/// "Previous" / "Next" label would mean new required copy this design does
+/// not otherwise need.
 class FoPaginationBar extends StatelessWidget {
   /// Creates a pagination bar.
   const FoPaginationBar({

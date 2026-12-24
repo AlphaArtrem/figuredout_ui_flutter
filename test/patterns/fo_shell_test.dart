@@ -248,7 +248,7 @@ void main() {
     });
   });
 
-  // F51 in Luxe: thirteen-plus destinations do not fit a short window, the
+  // Found in a consuming app: thirteen-plus destinations do not fit a short window, the
   // list scrolled, and nothing said so — the scrollbar of a desktop browser is
   // hidden until the pointer is over it, and the last rows were just cut off.
   group('FoShellScaffold sidebar overflow', () {
@@ -478,7 +478,7 @@ void main() {
         surfaceSize: const Size(900, 700),
         child: Scaffold(
           appBar: FoShellAppBar(
-            title: 'Luxe',
+            title: 'Acme',
             actions: const <Widget>[Icon(Icons.help_outline)],
             accountMenu: FoAccountMenuButton(
               userName: 'Priya',
@@ -495,7 +495,7 @@ void main() {
         ),
       );
 
-      expect(find.text('Luxe'), findsOneWidget);
+      expect(find.text('Acme'), findsOneWidget);
       // The same corner on every screen, whatever else the app puts up there.
       expect(
         tester.getCenter(find.byType(CircleAvatar)).dx,
@@ -511,19 +511,19 @@ void main() {
         surfaceSize: const Size(900, 700),
         child: const Scaffold(
           appBar: FoShellAppBar(
-            title: 'Luxe',
+            title: 'Acme',
             status: Chip(label: Text('Offline')),
           ),
           body: SizedBox(),
         ),
       );
 
-      expect(find.text('Luxe'), findsOneWidget);
+      expect(find.text('Acme'), findsOneWidget);
       expect(find.text('Offline'), findsOneWidget);
       // Beside, not instead of: the title survives status being present.
       expect(
         tester.getCenter(find.text('Offline')).dx,
-        greaterThan(tester.getCenter(find.text('Luxe')).dx),
+        greaterThan(tester.getCenter(find.text('Acme')).dx),
       );
     });
   });

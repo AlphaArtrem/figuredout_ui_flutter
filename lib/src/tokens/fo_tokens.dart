@@ -9,8 +9,8 @@ import 'package:flutter/material.dart';
 /// the two stay in step. `rgba(r, g, b, a)` becomes
 /// `Color(0xAARRGGBB)` with `AA = round(a * 255)`.
 ///
-/// Spacing and touch metrics are *not* ported from the web: they are kept from
-/// Luxe, because the consuming apps run on shop-floor tablets where a 48dp
+/// Spacing and touch metrics are *not* ported from the web: they are this
+/// package's own, because the consuming apps run on shop-floor tablets where a 48dp
 /// touch target and a 56dp field are load-bearing. Corner radii are the web
 /// package's since 0.7.0 — nothing about a gloved finger depends on them.
 ///
@@ -227,9 +227,8 @@ abstract final class FoTokens {
   // `FoTheme.dark(palette: FoDarkPalette.graphite)`. Neutral near-black greys
   // with a slight cool cast; the light theme's teal lifted for a dark ground,
   // so primary is one hue in both modes; status colours keep their true hue
-  // on a neutral ground. Chosen by Luxe's owner (canvas `darkthemes.json`,
-  // `notes/dark-themes.md`), where the ink/sky dark read poorly on the floor:
-  // invisible hairlines, input rings under 3:1, an inverted sunken step.
+  // on a neutral ground. An alternative for where the ink/sky dark reads
+  // poorly on a shop floor: invisible hairlines, input rings under 3:1, an inverted sunken step.
   // Washes are opaque, not alpha, so a chip reads the same on every surface.
 
   /// Graphite: the page.
@@ -517,7 +516,7 @@ abstract final class FoTokens {
   /// motion — the midpoint, so it reads as deliberate rather than stalled.
   static const double skeletonPulseStill = 0.6;
 
-  // ─── Spacing scale (Luxe's, not the web's) ────────────────────────────────
+  // ─── Spacing scale (not the web's) ────────────────────────────────
 
   /// 4dp.
   static const double space4 = 4.0;
@@ -577,11 +576,11 @@ abstract final class FoTokens {
   /// A hairline, in dp.
   static const double hairlineWidth = 1.0;
 
-  /// The accent rule down the leading edge of a toast — thick enough to read
-  /// as a deliberate stripe rather than a heavy border.
+  /// The width of a leading-edge accent rule. No component draws one any more
+  /// (rule 6); the constant stays because it is public.
   static const double accentRuleWidth = 4.0;
 
-  // ─── Page layout (ported — Luxe has no equivalent) ────────────────────────
+  // ─── Page layout (ported from the web) ────────────────────────
 
   /// `--measure`: the widest a page's content column ever gets.
   static const double measure = 1200.0;

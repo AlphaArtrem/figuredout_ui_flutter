@@ -79,8 +79,8 @@ class FoRadii {
 /// the three window-class breakpoints.
 ///
 /// The measure and gutter are ported from the web package, where every app
-/// used to hardcode its own. The touch floor and field height are Luxe's:
-/// these apps are used with a gloved finger on a shop floor.
+/// used to hardcode its own. The touch floor and field height are this
+/// package's own: these apps are used with a gloved finger on a shop floor.
 abstract final class FoLayout {
   /// The widest a page's content column ever gets. Beyond this, add gutter,
   /// not line length.

@@ -25,8 +25,7 @@ class SpacingRuler extends StatelessWidget {
   Widget build(BuildContext context) {
     return const DocPage(
       title: 'Spacing',
-      lede:
-          'Kept from Luxe rather than ported from the web package: these apps '
+      lede: 'Deliberately not the web package’s scale: these components '
           'are used with a gloved finger on a tablet, so the rem-based, '
           'pointer-tuned web scale does not transfer.',
       children: <Widget>[

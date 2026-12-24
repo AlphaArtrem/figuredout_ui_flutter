@@ -7,7 +7,7 @@ import 'package:flutter_test/flutter_test.dart';
 import '../support/pump.dart';
 
 void main() {
-  /// Rule §3.1 / G3 — the whole reason `FoCard` is not a Material `Card`.
+  /// Rule 1 — the whole reason `FoCard` is not a Material `Card`.
   ///
   /// A card clips its children, so a child that paints a full-bleed band —
   /// `FoSectionSurface`'s header, a table's header row — covers a hairline
@@ -41,7 +41,7 @@ void main() {
           box.position,
           DecorationPosition.foreground,
           reason: 'a hairline in decoration.border is painted under a clipped '
-              "child's full-bleed background and disappears — see rule 3.1",
+              "child's full-bleed background and disappears — see rule 1",
         );
       }
     });
@@ -81,8 +81,7 @@ void main() {
       expect(
         decoration.color,
         isNot(FoColors.light.surfaceRaised),
-        reason:
-            'G5 — white is the top of the ladder, not the resting surface. A '
+        reason: 'White is the top of the ladder, not the resting surface. A '
             'card that sits on white leaves "raised" with nowhere to go.',
       );
     });
@@ -146,7 +145,7 @@ void main() {
       );
     });
 
-    // Found by a consuming app's accessibility tour (legal_app traps §84):
+    // Found by a consuming app's accessibility tour:
     // the label was merged with the content, so every card labelled with its
     // own words was read twice — `label: "Roles\nRoles"` — and a card labelled
     // with a summary read the summary and then the same facts again.
@@ -226,7 +225,7 @@ void main() {
       // The card paints a fill, so a ListTile whose nearest Material ancestor
       // is *above* that fill splashes behind the card. Flutter asserts about
       // it rather than merely looking wrong, which is how a whole form full of
-      // list rows failed at once during the Luxe migration.
+      // list rows failed at once in a consuming app.
       await pumpFo(
         tester,
         child: FoCard(

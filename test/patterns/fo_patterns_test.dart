@@ -116,7 +116,7 @@ void main() {
         ),
       );
 
-      // G3 again: the heading row paints its own background to the frame's
+      // Rule 1 again: the heading row paints its own background to the frame's
       // edges inside the clip, so a border in `decoration` loses its top edge.
       final Iterable<DecoratedBox> bordered = tester
           .widgetList<DecoratedBox>(find.byType(DecoratedBox))

@@ -5,7 +5,7 @@ import 'package:widgetbook_annotation/widgetbook_annotation.dart' as widgetbook;
 import '../../support/doc_page.dart';
 
 /// `FoCard` at rest, tappable, and holding a full-bleed band — the last of
-/// which is the case rule §3.1 exists for.
+/// which is the case the foreground-hairline rule exists for.
 class Cards extends StatelessWidget {
   /// Creates the card page.
   const Cards({super.key});
@@ -98,7 +98,7 @@ class SectionSurfaces extends StatelessWidget {
     return DocPage(
       title: 'Section surface',
       lede: 'A framed section: header, rule, then content that reaches the '
-          'edges. This is the shape rule §3.1 was written for — the content '
+          'edges. This is the shape the hairline rule was written for: the content '
           'is usually a table that paints its own header row full width.',
       children: <Widget>[
         DocSection(

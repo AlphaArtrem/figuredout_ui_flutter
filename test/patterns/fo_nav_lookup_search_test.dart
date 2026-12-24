@@ -6,7 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 /// 0.7.1: numbered nav items, the lookup picker's likely section, scopes, "no
 /// filter" and total line, and the search palette's type tabs.
 ///
-/// The board sizes are the canvas's: a 390 × 844 phone and a 1440 × 1000
+/// The test sizes are a 390 × 844 phone and a 1440 × 1000
 /// desktop, in light and in Graphite dark.
 
 const Size _phone = Size(390, 844);
@@ -143,7 +143,7 @@ const List<FoLookupScope> _scopes = <FoLookupScope>[
   FoLookupScope(label: 'All orders', count: 25),
 ];
 
-/// Opens the picker the way the PickerWeb and PickerPhone boards show it.
+/// Opens the picker the way a user would, at [size].
 Future<void> _openPicker(
   WidgetTester tester, {
   Size size = _desktop,

@@ -5,8 +5,8 @@
 /// exist as far as a consumer is concerned, however public it looks in
 /// `lib/src/` — see AGENTS.md, "a barrel can silently omit an export".
 ///
-/// Read `docs/components.md` before changing anything: it carries the surface
-/// ladder, the five rules, and the gotchas that have already cost someone an
+/// Read `COMPONENT_GUIDE.md` before changing anything: it carries the surface
+/// ladder, the six rules, and the gotchas that have already cost someone an
 /// afternoon.
 library;
 
