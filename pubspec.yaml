@@ -26,7 +26,7 @@ dependencies:
   # The wide-table renderer. Flutter's own DataTable cannot size columns
   # proportionally or scroll a fixed header, both of which a table of
   # production rows needs.
-  data_table_2: ^2.5.14
+  data_table_2: ^3.0.0
   # The chart renderer. Its entry animation ignores reduced-motion
   # and leaves a line invisible in a background tab, in print and to
   # screenshot tooling, so every FoChart passes Duration.zero.
